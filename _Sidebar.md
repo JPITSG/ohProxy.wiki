@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Configuration]]
 * [[Usage Guide]]
+* [[CMD API]]
 * [[CLI Tools]]
 * [[Performance Tips]]
 * [[Testing]]
