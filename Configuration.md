@@ -156,7 +156,8 @@ module.exports = {
 ```
 
 **Counting semantics:**
-- A user is counted while their app is open and visible (the client reports itself as focused); backgrounded or closed apps do not count.
+- A user is counted while their app is open and visible; backgrounded or closed apps do not count.
+- Clients re-assert their visibility every ~10 seconds and reports expire after ~30 seconds, so devices that freeze, lose network, or vanish silently drop out of the count even if their connection lingers.
 - Authenticated clients are deduplicated by username, so one person with the app open on several devices counts once.
 - The plain integer count is written atomically whenever it changes — no polling needed.
 - On shutdown the file is reset to `0` so automations never act on a stale count while the proxy is down.
