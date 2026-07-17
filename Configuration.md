@@ -140,6 +140,35 @@ module.exports = {
 
 If no `socket` or `host` is configured, the MySQL worker remains dormant.
 
+## Active User Count Export
+
+ohProxy can write the number of users actively browsing the PWA to a file, so openHAB rules can react to whether anyone is actually watching (e.g. skip dashboard refreshes, delay maintenance restarts).
+
+```javascript
+module.exports = {
+  server: {
+    activeUsers: {
+      enabled: true,                          // default: false
+      filePath: '/path/to/state.ActiveUsers', // absolute path; required when enabled
+    },
+  },
+};
+```
+
+**Counting semantics:**
+- A user is counted while their app is open and visible (the client reports itself as focused); backgrounded or closed apps do not count.
+- Authenticated clients are deduplicated by username, so one person with the app open on several devices counts once.
+- The plain integer count is written atomically whenever it changes — no polling needed.
+- On shutdown the file is reset to `0` so automations never act on a stale count while the proxy is down.
+
+**openHAB integration example** — poll the file into an item with the Exec binding, or read it from a rule:
+
+```java
+val count = Integer::parseInt(new String(Files::readAllBytes(Paths::get("/path/to/state.ActiveUsers"))).trim())
+```
+
+Both settings can also be changed at runtime from the System Settings modal (FEATURES section) by admin users.
+
 ## Client Configuration
 
 ```javascript
