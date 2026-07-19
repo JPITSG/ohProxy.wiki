@@ -15,7 +15,7 @@ The bar sits at the bottom of the video, next to the mute/fullscreen buttons, an
 | Control | Action |
 |---------|--------|
 | Play/pause button | Freeze the stream (buffering continues in the background) and resume from the same spot |
-| Scrub track | Drag anywhere in the buffered window; a bubble shows the wall-clock time of that moment |
+| Scrub track | Touch or drag anywhere in the buffered window - playback follows the pointer live; a bubble shows the wall-clock time of that moment |
 | Offset label | How far behind live you are (keeps counting while paused) |
 | LIVE chip | Red while at the live edge (the playhead pins to the end of the track); tap it any time to snap back to live |
 
