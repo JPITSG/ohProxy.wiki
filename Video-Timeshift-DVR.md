@@ -1,12 +1,12 @@
 # Video Timeshift (DVR)
 
-Video widgets buffer their live stream **in browser memory** while they play, turning every camera card into a small DVR. A slim timeline bar appears over the video once a few seconds of history exist, letting you pause the feed, scrub back through everything you have watched this session, and jump back to live.
+Video widgets buffer their live stream **in browser memory** while they play, turning every camera card into a small DVR. A slim timeline bar appears over the video as soon as playback starts, letting you pause the feed, scrub back through everything you have watched this session, and jump back to live.
 
 Nothing is written to disk - the buffer lives in the tab's RAM only and is gone the moment the page closes or reloads.
 
 ## Using the timeline
 
-The bar sits at the bottom of the video, next to the mute/fullscreen buttons, and appears once ~5 seconds of history have buffered:
+The bar sits at the bottom of the video, next to the mute/fullscreen buttons, and appears as soon as the stream starts playing:
 
 ```
 [⏸] [-0:42] ━━━━━━━━●━━━━━ [● LIVE]
@@ -17,7 +17,7 @@ The bar sits at the bottom of the video, next to the mute/fullscreen buttons, an
 | Play/pause button | Freeze the stream (buffering continues in the background) and resume from the same spot |
 | Scrub track | Drag anywhere in the buffered window; a bubble shows the wall-clock time of that moment |
 | Offset label | How far behind live you are (keeps counting while paused) |
-| LIVE chip | Red while at the live edge; tap it any time to snap back to live |
+| LIVE chip | Red while at the live edge (the playhead pins to the end of the track); tap it any time to snap back to live |
 
 While you are behind live, the track fill turns from red to indigo and the stream clock (top right) switches to an indigo chip showing the **wall-clock time of the frame on screen**, so a scrubbed-back view is never mistaken for live.
 
