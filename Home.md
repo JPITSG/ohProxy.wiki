@@ -6,6 +6,7 @@ Welcome to the ohProxy documentation wiki.
 
 - [[Configuration]] - Detailed configuration options
 - [[Usage Guide]] - URL parameters, proxy endpoints, streaming
+- [[Video Timeshift DVR]] - In-browser pause/rewind buffer on video widgets
 - [[CMD API]] - Simple HTTP endpoint for sending commands to OpenHAB items
 - [[CLI Tools]] - User and session management commands
 - [[Performance Tips]] - Optimization recommendations

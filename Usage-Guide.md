@@ -67,6 +67,8 @@ proxyAllowlist: [
 **Requirements:**
 - FFmpeg must be installed on the server
 
+While playing, video widgets keep an in-memory timeshift buffer so users can pause and scrub back through the live stream - see [[Video Timeshift DVR]].
+
 ## Classic UI
 
 Legacy openHAB Classic UI is proxied at `/openhab.app`, with a convenience redirect at `/classic`.

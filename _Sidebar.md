@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Configuration]]
 * [[Usage Guide]]
+* [[Video Timeshift DVR]]
 * [[CMD API]]
 * [[CLI Tools]]
 * [[Performance Tips]]
