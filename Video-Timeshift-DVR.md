@@ -17,11 +17,11 @@ The bar sits at the bottom of the video, next to the mute/fullscreen buttons, an
 | Play/pause button | Freeze the stream (buffering continues in the background) and resume from the same spot |
 | Scrub track | Touch or drag anywhere in the buffered window - the video freezes on the frame under the pointer while held and resumes playing where you release; a bubble shows the wall-clock time of that moment |
 | Offset label | How far behind live you are (keeps counting while paused) |
-| LIVE chip | Red while at the live edge (the playhead pins to the end of the track); tap it any time to snap back to live |
+| LIVE chip | Red with a pulsing dot while at the live edge (the playhead pins to the end of the track); tap it any time to snap back to live |
 
 While you are behind live, the track fill turns from red to indigo and the stream clock (top right) switches to an indigo chip showing the **wall-clock time of the frame on screen**, so a scrubbed-back view is never mistaken for live.
 
-The timeline works in the normal card layout and in fullscreen. On phones where fullscreen rotates the video to fit the screen, the timeline rotates with it and stays on the video's visual bottom edge.
+Pinch/click zoom keeps working while paused or reviewing history. The timeline works in the normal card layout and in fullscreen. On phones where fullscreen rotates the video to fit the screen, the timeline rotates with it and stays on the video's visual bottom edge.
 
 ## What survives what
 
