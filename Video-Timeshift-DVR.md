@@ -6,7 +6,7 @@ Nothing is written to disk - the buffer lives in the tab's RAM only and is gone 
 
 ## Using the timeline
 
-The bar sits at the bottom of the video, next to the mute/fullscreen buttons, and appears as soon as the stream starts playing:
+The bar sits at the bottom of the video, next to the mute/fullscreen buttons, and appears as soon as the stream starts playing (its controls unlock once ~5 seconds of history have buffered):
 
 ```
 [⏸] [-0:42] ━━━━━━━━●━━━━━ [● LIVE]
