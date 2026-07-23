@@ -15,7 +15,7 @@ The bar sits at the bottom of the video, next to the mute/fullscreen buttons, an
 | Control | Action |
 |---------|--------|
 | Play/pause button | Freeze the stream (buffering continues in the background) and resume from the same spot |
-| Scrub track | The track represents the full timeshift window; the brighter portion is what has buffered so far (the dim left part is not available yet). Touch or drag anywhere - the video freezes on the frame under the pointer while held and resumes playing where you release; a bubble shows the wall-clock time of that moment |
+| Scrub track | The track represents everything buffered so far this session: the left end is the oldest footage, the right end is live, so the played fill spans the full bar while at the live edge. Touch or drag anywhere - the video freezes on the frame under the pointer while held and resumes playing where you release; a bubble shows the wall-clock time of that moment. While behind live, the playhead glides smoothly to its new spot as incoming video stretches the timeline |
 | Offset label | How far behind live you are (keeps counting while paused) |
 | LIVE chip | Red with a pulsing dot while at the live edge (the playhead pins to the end of the track); tap it any time to snap back to live |
 
