@@ -98,14 +98,14 @@ Below the search controls in the SEARCH HISTORY box, a row of VCR-style buttons 
 
 | Control | Action |
 |---------|--------|
-| Play | Clears the map down to the day's oldest pin and reveals one pin every 2 seconds; while paused, resumes |
+| Play | Clears the map down to the day's oldest pin and reveals one pin every second; while paused, resumes |
 | Pause | Freezes playback in place |
-| Stop | Ends playback and restores the full day view |
+| Stop | Ends playback and restores the full set of pins (the map stays where it is) |
 | Back / Forward | Step one pin backward or forward through the sequence (usable while playing or paused); greyed out unless playback is in progress |
 
-During playback the newest revealed pin becomes the red marker and the anchored date/time tooltip travels with it, so you can read the time of day as the route replays. The camera fits the whole day's extent when playback starts and then stays put - you can pan and zoom freely while it runs.
+During playback the newest revealed pin becomes the red marker and the anchored date/time tooltip travels with it, so you can read the time of day as the route replays. The camera fits the whole day's extent when playback starts and then stays put - you can pan and zoom freely while it runs. If you have moved away and the next pin would appear out of view, the map pans just enough to bring it into view.
 
-Pins that moved less than 50 meters from the last displayed pin are skipped, so hours spent at one spot don't stall the replay on near-identical GPS jitter (the day's final pin is always shown). Reaching the end restores the original view automatically, the same as pressing Stop. Play is available whenever the day has at least two pins; loading a different day ends any active playback.
+Pins that moved less than 50 meters from the last displayed pin are skipped, so hours spent at one spot don't stall the replay on near-identical GPS jitter (the day's final pin is always shown). Reaching the end restores the full set of pins automatically, the same as pressing Stop - the map never jumps on the final pin drop. Play is available whenever the day has at least two pins; loading a different day ends any active playback.
 
 **Database Schema:**
 
