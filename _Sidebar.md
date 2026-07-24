@@ -4,6 +4,7 @@
 * [[Configuration]]
 * [[Usage Guide]]
 * [[Video Timeshift DVR]]
+* [[Weather Widget]]
 * [[CMD API]]
 * [[CLI Tools]]
 * [[Performance Tips]]
