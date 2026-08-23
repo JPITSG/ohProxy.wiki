@@ -34,6 +34,24 @@ Tiles are rendered on demand (then cached) by an in-process renderer:
 
 Rendered tiles carry an `X-Tile-Cache` response header naming the tier that served them (`render-hit`, `rendered`, `raster-hit`, `miss`, `coalesced`), which pairs with the debug logging toggle for verifying behaviour.
 
+## Data freshness
+
+A small pill in the presence map's bottom-right corner shows how old the **oldest** map data currently on screen is (measured against the authoritative source for each visible tile - the vector tile a render derives from, else the cached raster copy):
+
+```
+[⟳ map data 24d old]
+```
+
+| Pill colour | Meaning |
+|-------------|---------|
+| Green | Everything on screen is within the configured `maxAgeDays` (default 30) |
+| Red | At least one visible tile is older than `maxAgeDays` |
+| Neutral grey | Nothing cached for this view yet ("map data …") |
+
+The label updates after every pan, zoom and tile load. Note it shows the *oldest* tile in view, so a single stale corner tile drives the colour.
+
+The **refresh icon** on the pill's left marks all visible map data for renewal: the server backdates the area's tiles past the max age, immediately re-pulls vector sources via a one-off primer run (this works even when the periodic primer is disabled), and re-renders follow automatically. Cached raster tiles refresh the next time they are served. Each refresh also bumps a tile-URL epoch (`?e=N`), so browsers drop their long-cached tile copies on the next page load. The pill briefly reads as stale after clicking - that is the "marked for renewal" state - and turns green once fresh data has landed (typically seconds for vector-covered areas).
+
 ## Settings
 
 Admin users configure everything under **System Settings → MAP TILES** (server group):
