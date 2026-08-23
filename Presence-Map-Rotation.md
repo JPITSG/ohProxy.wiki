@@ -34,7 +34,7 @@ While the map is rotated a compass button appears in the map controls, with a ne
 | Tap the compass | The map animates back to north-up |
 | Release a gesture within ~7° of north | Auto-snaps the rest of the way to north |
 | Load a different day (search or nearby days) | Resets to north-up before fitting the day's route |
-| Center button | Recenters but keeps your rotation - the compass is the reset |
+| Center map button | Recenters at the default zoom and resets to north-up |
 
 ## Good to know
 
