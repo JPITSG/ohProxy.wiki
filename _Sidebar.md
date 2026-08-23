@@ -5,6 +5,7 @@
 * [[Usage Guide]]
 * [[Video Timeshift DVR]]
 * [[Presence Map Tiles]]
+* [[Presence Map Rotation]]
 * [[Weather Widget]]
 * [[CMD API]]
 * [[CLI Tools]]
