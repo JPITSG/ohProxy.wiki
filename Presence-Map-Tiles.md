@@ -46,11 +46,11 @@ A small pill in the presence map's bottom-right corner shows how old the **oldes
 |-------------|---------|
 | Green | Everything on screen is within the configured `maxAgeDays` (default 30) |
 | Red | At least one visible tile is older than `maxAgeDays` |
-| Neutral grey | Nothing cached for this view yet ("map data …") |
+| Neutral grey | Nothing cached for this view yet ("map data …") or a manual refresh is in flight ("map data refreshing…") |
 
 The label updates after every pan, zoom and tile load. Note it shows the *oldest* tile in view, so a single stale corner tile drives the colour.
 
-The **refresh icon** on the pill's left marks all visible map data for renewal: the server backdates the area's tiles past the max age, immediately re-pulls vector sources via a one-off primer run (this works even when the periodic primer is disabled), and re-renders follow automatically. Cached raster tiles refresh the next time they are served. Each refresh also bumps a tile-URL epoch (`?e=N`), so browsers drop their long-cached tile copies on the next page load. The pill briefly reads as stale after clicking - that is the "marked for renewal" state - and turns green once fresh data has landed (typically seconds for vector-covered areas).
+The **refresh icon** on the pill's left marks all visible map data for renewal: the server backdates the area's tiles past the max age, immediately re-pulls vector sources via a one-off primer run (this works even when the periodic primer is disabled), and re-renders follow automatically. Cached raster tiles refresh the next time they are served. Each refresh also bumps a tile-URL epoch (`?e=N`), so browsers drop their long-cached tile copies on the next page load. While the renewal is pending the pill shows a neutral "map data refreshing…" (the backdating would otherwise read as an alarming "31d old" in red) and keeps re-checking every few seconds, turning green once fresh data has landed (typically seconds for vector-covered areas). If a marked tile never receives fresh data within a few minutes, the pill falls back to the honest stale age.
 
 ## Settings
 
