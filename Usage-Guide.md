@@ -19,6 +19,16 @@ https://your-proxy.com/?pause=true
 https://your-proxy.com/?fast=true
 ```
 
+## Item Settings and Historical State Search
+
+Administrators can open an item's settings with Ctrl/Cmd-click or right-click on a card. On a touch screen, hold two fingers on the card for two seconds. The **Historical Values** section shows the three most recent state transitions and can be paged backward and forward.
+
+When a usable MySQL persistence connection is configured, the same section also includes **Search displayed states**. Enter a term and press Enter or **Search**. Results are case-insensitive, show five transitions per page, and can be continued with **Search older**; **Newer matches** returns to an already loaded page. The red clear button exits search and restores the ordinary recent-history view.
+
+Search operates on the state text that users see rather than the raw database value. Sitemap command mappings, openHAB `MAP(...)` transformations, number/unit patterns, and DateTime patterns are applied before matching and before adjacent equal states are collapsed. Group-item searches apply each member's own display pattern and identify the member beside every result.
+
+The browser never receives MySQL connection settings. The search control is hidden unless the database name, username, and either an absolute socket path or a valid host are configured, the optional port is valid, the connection is live, and the item has a persistence mapping. Each search action scans a bounded window; if no result occurs in that window, **Search older** continues from an opaque cursor without rescanning newer rows.
+
 ## Proxy Endpoint
 
 Proxy external images through ohProxy (http/https only, with domain allowlist):

@@ -132,6 +132,8 @@ module.exports = {
 - Use `host` and `port` for TCP connections (remote or local)
 - If `socket` is set, `host` and `port` are ignored
 
+MySQL also powers historical state search in the admin item-settings modal. The search control appears only when `database`, `username`, and either an absolute `socket` path or a valid `host` are populated, the optional `port` is in range, a live connection exists, and the selected item has a persistence mapping. A blank password remains valid for socket-authenticated or passwordless read-only accounts. See [[Usage Guide#item-settings-and-historical-state-search]] for search behavior and display-state transformation details.
+
 **Logging:**
 - `[MySQL] Connecting to {target}...` - Connection attempt
 - `[MySQL] Connection to {target} established` - Successful connection
