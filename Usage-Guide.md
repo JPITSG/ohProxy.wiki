@@ -23,7 +23,7 @@ https://your-proxy.com/?fast=true
 
 Administrators can open an item's settings with Ctrl/Cmd-click or right-click on a card. On a touch screen, hold two fingers on the card for two seconds. The **Historical Values** section shows the three most recent state transitions and can be paged backward and forward.
 
-When a usable MySQL persistence connection is configured, the same section also includes **Search displayed states**. Enter a term and press Enter or **Search**. Results are case-insensitive, show five transitions per page, and can be continued with **Search older**; **Newer matches** returns to an already loaded page. The red clear button exits search and restores the ordinary recent-history view.
+When a usable MySQL persistence connection is configured, the same section also includes **Search displayed states**. Enter a term and press Enter or **Search**. Results are case-insensitive, show three transitions per page, and can be continued with **Search older**; **Newer matches** returns to an already loaded page. The red clear button exits search and restores the ordinary recent-history view.
 
 Search operates on the state text that users see rather than the raw database value. Sitemap command mappings, openHAB `MAP(...)` transformations, number/unit patterns, and DateTime patterns are applied before matching and before adjacent equal states are collapsed. Group-item searches apply each member's own display pattern and identify the member beside every result.
 
