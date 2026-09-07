@@ -27,6 +27,8 @@ When a usable MySQL persistence connection is configured, the same section also 
 
 Search operates on the state text that users see rather than the raw database value. Sitemap command mappings, openHAB `MAP(...)` transformations, number/unit patterns, and DateTime patterns are applied before matching and before adjacent equal states are collapsed. Group-item searches apply each member's own display pattern and identify the member beside every result.
 
+For groups, member labels are searchable too. A term that matches a member label (for example, **Utility Window**) searches those members directly, so an infrequently changing member's older history is not buried behind newer events from the rest of the group. If no member label matches, the search checks displayed states across all members. Matching uses the complete displayed `member · state` text, and repeated states are collapsed separately for each member.
+
 The browser never receives MySQL connection settings. The search control is hidden unless the database name, username, and either an absolute socket path or a valid host are configured, the optional port is valid, the connection is live, and the item has a persistence mapping. Each search action scans a bounded window; if no result occurs in that window, **Search older** continues from an opaque cursor without rescanning newer rows.
 
 ## Proxy Endpoint
